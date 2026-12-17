@@ -2,8 +2,8 @@
 
 복리와 월별 배당 현금흐름, 일반·ISA·연금계좌 세후 비교, 금융소득 2,000만 원과 건보료 영향까지.
 
-- 라이브: https://yunhaer.github.io/dividend-etf-calc/
-- 개인정보처리방침: https://yunhaer.github.io/dividend-etf-calc/privacy.html
+- 라이브: https://yunhaer.com/dividend-etf-calc/
+- 개인정보처리방침: https://yunhaer.com/dividend-etf-calc/privacy.html
 
 ## 기능
 - 원금·월 적립금·배당률·배당성장률·주가상승률 기반 월별 현금흐름과 연차별 표
@@ -21,4 +21,4 @@
 ## 면책
 참고용 시뮬레이터이며 투자 권유·세무 자문이 아닙니다. 배당률은 가정값입니다.
 
-문의: iamkimuk@gmail.com
+문의: contact@yunhaer.com

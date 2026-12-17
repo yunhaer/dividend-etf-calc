@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yunhaer.github.io/dividend-etf-calc/sitemap.xml
+Sitemap: https://yunhaer.com/dividend-etf-calc/sitemap.xml
