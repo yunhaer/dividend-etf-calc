@@ -1277,7 +1277,7 @@
     $("out-dep-status").textContent = dep.ok ? "유지" : "탈락 (" + dep.why + ")";
 
     var op = outsidePremium(fin, currentRateYear);
-    $("out-outside-month").textContent = op.month > 0 ? won(op.month) : "0원 (2,000만 원 이하)";
+    $("out-outside-month").textContent = op.month > 0 ? won(op.month) : (fin > OUTSIDE_DEDUCT ? "0원" : "0원 (2,000만 원 이하)");
     $("out-hi-add").textContent = won(op.hi) + (op.capped ? " (상한)" : "");
     $("out-ltc-add").textContent = won(op.ltc);
     $("out-ins-year").textContent = won(op.total);
@@ -1294,7 +1294,7 @@
       else setStat("st-health", "danger", "피부양자 탈락", dep.why + " → 지역가입자 보험료가 부과됩니다");
     } else if (isWorker) {
       if (op.total > 0) setStat("st-health", "warn", "보수외소득 보험료 발생", "연 " + won(op.total) + "을 본인이 추가로 부담합니다");
-      else setStat("st-health", "ok", "추가 보험료 없음", "보수외소득이 연 2,000만 원 이하입니다");
+      else setStat("st-health", "ok", "추가 보험료 없음", fin > OUTSIDE_DEDUCT ? "초과분이 적어 보수외소득 월액이 0원으로 산정됩니다" : "보수외소득이 연 2,000만 원 이하입니다");
     } else {
       setStat("st-health", "", "지역가입자", "소득·재산을 합산한 보험료가 부과됩니다 · 아래 링크에서 계산하세요");
     }
