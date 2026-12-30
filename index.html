@@ -408,6 +408,7 @@
   .note b{ color:var(--text-soft); }
   .note.warn{ border-color:color-mix(in srgb,var(--warn) 34%, var(--border)); background:var(--warn-soft); color:var(--text-soft); }
   .note.danger{ border-color:color-mix(in srgb,var(--danger) 34%, var(--border)); background:var(--danger-soft); color:var(--text-soft); }
+  .note.note--danger{ border-color:color-mix(in srgb,var(--danger) 34%, var(--border)); background:var(--danger-soft); color:var(--text-soft); }
   .note.ok{ border-color:color-mix(in srgb,var(--ok) 34%, var(--border)); background:var(--ok-soft); color:var(--text-soft); }
 
   /* ── 상태 배지 ── */
@@ -1332,7 +1333,7 @@
       if (dep.ok) {
         note = "피부양자 유지 중에는 직장가입자 보수외소득 보험료(연 2,000만 원 초과분 기준)가 부과되지 않습니다.";
       } else {
-        noteEl.className = "note danger";
+        noteEl.className = "note note--danger";
         note = "피부양자에서 탈락하면 <strong>지역가입자</strong>로 전환되어 소득·재산을 합산한 지역보험료가 부과됩니다. 직장가입자 보수외소득 보험료는 직장가입자에게만 붙는 보험료라 이 경우 해당되지 않아 표시하지 않았습니다. 지역보험료는 <a href=\"https://yunhaer.com/health-tax-break-even/\">건보료·종소세 손익분기 계산기</a>에서 확인하세요.";
       }
     } else if (isWorker) {
